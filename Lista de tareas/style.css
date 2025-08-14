@@ -1,0 +1,35 @@
+body{background-color:#1E1E2E ;
+    margin: 20px;
+
+}
+body h1,  p {
+   color: #E0E0E0 ;
+}
+.lista{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.lista li{
+    justify-content: space-between;
+    color: #E0E0E0;
+    background-color:#2E2E3E ;
+    padding: 20px;
+    max-width:300% ;
+    max-height:300% ;
+    border-radius: 10px;
+    margin: 10px;
+    text-align: center;
+}
+.contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+button{
+    background-color: #FF5555;
+   margin:10px ;
+    border-radius: 8px;
+    cursor:pointer;
+}

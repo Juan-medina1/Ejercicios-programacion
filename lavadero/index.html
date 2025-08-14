@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="estilo.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavadero JM</title>
+</head>
+
+<body>
+    <header>
+        <h1>Lavadero JM</h1>
+    </header>
+
+    <section class="formulario">
+        <input type ="text" id="inputAuto" placeholder="nombre auto">
+        <button id="botonAgregar">Agregar Auto</button>
+    </section>
+
+    <section class="contenedor">
+        <div class="columna1" id="espera">
+            <h2>En espera</h2>
+        </div>
+
+        <div class="columna2" id="proceso">
+            <h2>En proceso </h2>
+        </div>
+
+        <div class="columna3" id="finalizado">
+            <h2>Finalizados</h2>
+             <p>Carros Finalizados: <span id="contador">0</span></p>
+        </div>
+    </section>
+    
+    <script src="javascript.js"></script>
+</body>
+</html>
